@@ -1,9 +1,9 @@
-# Session XX - <Title>
+# Session 01 - Deep diving in Cardanno
 
 - Student: <full name> Nguyễn Hữu Trường Phước
-- GitHub: [@<username>](https://github.com/<username>)
+- GitHub: (https://github.com/phuocbin-00)
 - Submitted: 2026-12-17
-- Commit: <URL>
+- Commit: <URL>https://github.com/phuocbin-00/devlog-bootcamp-ss1/commit/a4df7d01bccc165b5aed3b1f5ecf27722e33411b
 
 ## 1. Summary
 
